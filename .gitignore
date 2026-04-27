@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-web/
+coverage/
+.env
+.env.*
+.social-media-sidekick.json
+data/*.sqlite
+data/*.sqlite-*
+outputs/*
+!outputs/.gitkeep
